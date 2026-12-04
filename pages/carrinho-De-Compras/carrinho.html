@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho de Compras - Emagreça Comendo!!!</title>
+    <link rel="stylesheet" href="carrinho.css">
+</head>
+
+<body>
+    <header>
+        <h1>Carrinho de Compras</h1>
+        <nav>
+            <a href="../../index.html">Home</a>
+            <a href="../produtos/produtos.html">Produtos</a>
+            <a href="../login/login.html" id="link-login">Entrar</a>
+            <a href="../cadastro/cadastro.html" id="link-cadastro">Cadastrar</a>
+            <span id="boas-vindas-usuario" style="display: none; font-weight: 600; color: #274712;"></span>
+            <button type="button" id="btn-sair" style="display: none;">Sair</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="carrinho-container">
+            <div class="carrinho-topo">
+                <h2>Seus Itens Selecionados</h2>
+                <button type="button" id="btn-limpar-carrinho" class="btn-secundario">Limpar Carrinho</button>
+            </div>
+
+            <div id="mensagem-carrinho-vazio" class="carrinho-vazio" hidden>
+                <p>Seu carrinho ainda está vazio.</p>
+                <a href="../produtos/produtos.html" class="btn-comprar">Explorar Kits e Temperos</a>
+            </div>
+
+            <div class="tabela-container" id="area-tabela-carrinho">
+                <table id="tabela-carrinho">
+                    <thead>
+                        <tr>
+                            <th>Produto</th>
+                            <th>Preço Unitário</th>
+                            <th>Quantidade</th>
+                            <th>Subtotal</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-carrinho"></tbody>
+                </table>
+            </div>
+
+            <div class="resumo-pedido" id="area-resumo-pedido">
+                <div class="resumo-valores">
+                    <p>Total de itens: <strong id="total-itens">0</strong></p>
+                    <p class="total-geral">Total a pagar: <strong id="valor-total"> R$ 0,00 </strong></p>
+                </div>
+
+                <div class="acoes-finalizacao">
+                    <a href="../produtos/produtos.html" class="btn-continuar">Continuar Comprando</a>
+                    <button type="button" id="btn-finalizar-compra" class="btn-finalizar">Finalizar Pedido</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Emagreça Comendo!!! Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="carrinho.js"></script>
+
+</body>
+
+</html>

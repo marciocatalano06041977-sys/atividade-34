@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Emagreça Comendo!!!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Painel de Cadastro</h1>
+        <nav>
+            <a href="../../index.html">Home</a>
+            <a href="../login/login.html">Entrar</a>
+        </nav>
+    </header>
+
+    <main>
+        <aside>
+            <img src="../assets/lasanha1.jpg" alt="lasanha a bolonhesa">
+        </aside>
+        <div class="form-container">
+            <h2>Crie sua Conta</h2>
+            <form action="../login/login.html" method="GET">
+                <div class="input-grupo">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" required placeholder="Digite seu nome completo">
+                </div>
+                <div class="input-grupo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" required placeholder="seu@email.com">
+                </div>
+                <div class="input-grupo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" required placeholder="Sua senha">
+                </div>
+                <div class="input-grupo">
+                    <label for="conf-senha">Confirmar Senha</label>
+                    <input type="password" id="conf-senha" required placeholder="Confirme sua senha">
+                </div>
+                <div class="input-grupo">
+                    <label for="rg">RG</label>
+                    <input type="text" id="rg" required placeholder="00.000.000-0">
+                </div>
+                <div class="input-grupo">
+                    <label for="cpf">CPF</label>
+                    <input type="text" id="cpf" required placeholder="000.000.000-00">
+                </div>
+                <div class="input-grupo">
+                    <label for="endereco">Endereço</label>
+                    <input type="text" id="endereco" required placeholder="Rua, número, bairro">
+                </div>
+                <div class="input-grupo">
+                    <label for="cep">CEP</label>
+                    <input type="text" id="cep" required placeholder="00000-000">
+                </div>
+                <div class="input-grupo">
+                    <label for="cidade">Cidade</label>
+                    <input type="text" id="cidade" required placeholder="Sua cidade">
+                </div>
+                <div class="input-grupo">
+                    <label for="estado">Estado</label>
+                    <input type="text" id="estado" required placeholder="UF">
+                </div>
+                <div class="input-grupo">
+                    <label for="pais">País</label>
+                    <input type="text" id="pais" required value="Brasil">
+                </div>
+                <div class="input-grupo">
+                    <label for="data-nasc">Data de Nascimento</label>
+                    <input type="date" id="data-nasc" required>
+                </div>
+
+                <button type="submit">Cadastrar</button>
+            </form>
+
+            <section id="secao-admin">
+                <p id="status-admin">Dados ocultos para usuários comuns (proteção LGPD).</p>
+                <button type="button" id="btn-toggle-admin">Acesso Administrador</button>
+
+                <div id="area-admin-dados" hidden>
+                    <h3>Registros Cadastrados (Visão do Administrador)</h3>
+                    <label>
+                        <input type="checkbox" id="revelar-sensiveis">
+                        Revelar dados completos (CPF, RG, E-mail e Endereço)
+                    </label>
+
+                    <div class="tabela-responsiva">
+                        <table id="tabela-usuarios">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Nome</th>
+                                    <th>E-mail</th>
+                                    <th>RG</th>
+                                    <th>CPF</th>
+                                    <th>Endereço / CEP</th>
+                                    <th>Cidade</th>
+                                    <th>Estado</th>
+                                    <th>País</th>
+                                    <th>Data Nasc.</th>
+                                    <th>Ações</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tbody-usuarios"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <div class="links-apoio">
+                <a href="../login/login.html">Já tem uma conta? Faça login</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Emagreça Comendo!!! Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="cadastro.js"></script>
+</body>
+
+</html>

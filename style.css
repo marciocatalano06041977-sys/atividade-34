@@ -1,0 +1,306 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+   background-color: #f3f9f1;
+    color: #2c3e50;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    line-height: 2.2;
+    margin: 0;
+}
+
+header {
+   background-color: #ffffff;
+    color: #2c3e50;
+    padding: 1.2rem 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #5b9e28;
+    letter-spacing: -0.5px;
+}
+
+nav {
+   display: flex;
+    align-items: center;
+    gap: 1.8rem;
+}
+
+nav a {
+    color: #333333;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.07rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #5b9e28;
+}
+
+/* Estilo tipo botão pílula para Login / Cadastrar (baseado no topo da referência) */
+nav a[href*="login"] {
+    background-color: #dcf0d3;
+    color: #386616;
+    padding: 0.5rem 1.4rem;
+    border-radius: 20px;
+}
+
+nav a[href*="home"] {
+    background-color: #dcf0d3;
+    color: #386616;
+    padding: 0.5rem 1.4rem;
+    border-radius: 20px;
+}
+nav a[href*="cadastro"] {
+    background-color: #5b9e28;
+    color: #ffffff;
+    padding: 0.5rem 1.4rem;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+nav a[href*="cadastro"]:hover {
+    background-color: #4a8320;
+    color: #ffffff;
+}
+nav a[href*="home"] {
+    background-color: #5b9e28;
+    color: #ffffff;
+    padding: 0.5rem 1.4rem;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+nav a[href*="home"]:hover {
+    background-color: #4a8320;
+    color: #ffffff;
+}
+
+nav a[href*="produtos"] {
+    background-color: #5b9e28;
+    color: #ffffff;
+    padding: 0.5rem 1.4rem;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+nav a[href*="produtos"]:hover {
+    background-color: #4a8320;
+    color: #ffffff;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 1.5rem;
+    max-width: 1150px;
+    margin: 0 auto;
+    width: 100%;
+    gap: 2.5rem;
+}
+
+
+.secao-conteudo {
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+    border: 4px solid #ebf4e8;
+}
+
+.secao-conteudo h2 {
+    color :#274712;
+    font-size :1.8rem;
+    font-weight :700;
+    position :relative ;
+}
+
+.secao-conteudo h3 {
+    color: #386616;
+    font-size: 1.3rem;
+    margin-top: 1.5rem;
+}
+
+.secao-conteudo ul, .secao-conteudo ol {
+    padding-left: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+.destaque-box {
+   background: #d8f0ce;
+    border-left: 6px solid #5b9e28;
+    padding: 1.2rem 1.5rem;
+    border-radius: 12px;
+    color: #213d0e;
+}
+
+/* Tabelas Flexíveis para o Book Menu */
+.tabela-container {
+   width: 100%;
+    overflow-x: auto;
+    display: flex;
+    flex-direction: column;
+    margin-top: 0.5rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+table {
+   width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #ffffff;
+    text-align: left;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+th, td {
+    padding: 1rem 1.1rem;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #f0f4ee;
+}
+
+th {
+    background-color: #5b9e28;
+    color: #ffffff;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+
+}
+
+tr:nth-child(even) {
+    background-color: #f9fcf8;
+}
+
+tr:last-child td {
+    border-bottom: none;
+} 
+
+tr:hover {
+    background-color: #f0f7ec;
+}
+
+/* Vitrine de Produtos na Home */
+.produtos-container {
+   display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.produto-card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #eef6eb;
+}
+
+.produto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+}
+
+.produto-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-bottom: 3px solid #eaf5e6;
+}
+
+.produto-info {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    flex: 1;
+}
+
+.produto-info h3 {
+    color: #274712;
+    font-size: 1.25rem;
+}
+
+.preco {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #5b9e28;
+}
+
+.btn-comprar {
+    background-color: #5b9e28;
+    color: white;
+    text-align: center;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 25px;
+    margin: 0 1.5rem 1.5rem 1.5rem;
+    transition: background-color 0.3s ease, transform 0.2s;
+    display: block;
+}
+
+.btn-comprar:hover {
+    background-color: #48821d;
+    transform: scale(1.02);
+}
+aside {
+    display: flex;
+    justify-content: center;
+    padding: 1.5rem 1rem;
+}
+
+aside img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+
+footer {
+    background-color: #1e3310;
+    color: #d2e8c6;
+    text-align: center;
+    padding: 2rem 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: auto;
+    font-size: 1.9rem;
+}

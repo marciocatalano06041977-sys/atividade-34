@@ -1,0 +1,274 @@
+CSS
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f3f9f1;
+    color: #2c3e50;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #ffffff;
+    color: #2c3e50;
+    padding: 1.2rem 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #5b9e28;
+    letter-spacing: -0.5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.5rem 1.4rem;
+    border-radius: 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a[href*="login"] {
+    background-color: #dcf0d3;
+    color: #386616;
+}
+
+nav a[href*="index"],
+nav a[href*="produtos"],
+nav a[href*="cadastro"] {
+    background-color: #5b9e28;
+    color: #ffffff;
+}
+
+nav a:hover {
+    background-color: #4a8320;
+    color: #ffffff;
+}
+
+#btn-sair {
+    background-color: #2c3e50;
+    color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    padding: 0.45rem 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 1.5rem;
+    max-width: 1150px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.carrinho-container {
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+    border: 1px solid #ebf4e8;
+}
+
+.carrinho-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.carrinho-topo h2 {
+    color: #274712;
+    font-size: 1.7rem;
+}
+
+.carrinho-vazio {
+    text-align: center;
+    padding: 3rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.tabela-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 14px;
+    border: 1px solid #e6efe2;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 1rem;
+    border-bottom: 1px solid #f0f4ee;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #5b9e28;
+    color: #ffffff;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.produto-celula {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.produto-celula img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #e4eee0;
+}
+
+.controle-qtd {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: #f3f9f1;
+    padding: 0.3rem 0.6rem;
+    border-radius: 20px;
+}
+
+.btn-qtd {
+    background-color: #5b9e28;
+    color: #ffffff;
+    border: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-qtd:hover {
+    background-color: #48821d;
+}
+
+.btn-remover {
+    background-color: #c0392b;
+    color: #ffffff;
+    border: none;
+    padding: 0.4rem 0.85rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.btn-remover:hover {
+    background-color: #a93226;
+}
+
+.btn-secundario {
+    background-color: #e74c3c;
+    color: #ffffff;
+    border: none;
+    padding: 0.55rem 1.2rem;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.resumo-pedido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid #eaf5e6;
+}
+
+.total-geral {
+    font-size: 1.35rem;
+    color: #274712;
+}
+
+.acoes-finalizacao {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn-continuar {
+    background-color: #dcf0d3;
+    color: #386616;
+    text-decoration: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+.btn-finalizar,
+.btn-comprar {
+    background-color: #5b9e28;
+    color: #ffffff;
+    border: none;
+    text-decoration: none;
+    padding: 0.8rem 1.8rem;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-finalizar:hover,
+.btn-comprar:hover {
+    background-color: #48821d;
+}
+
+footer {
+    background-color: #1e3310;
+    color: #d2e8c6;
+    text-align: center;
+    padding: 2rem 1.5rem;
+    margin-top: auto;
+    font-size: 1.1rem;
+}
